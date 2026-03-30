@@ -1,0 +1,158 @@
+Game Trace Log - 2025-02-13 23:47:40.751993
+==================================================
+Max Timeout: 5 Seconds
+Max Turns: 100
+Player 1: Human
+Player 2: Human
+==================================================
+
+Initial Board State
+
+Player white goes first.
+
+   5   bK  bQ  bB  bN   .
+   4    .   .  bp  bp   .
+   3    .   .   .   .   .
+   2    .  wp  wp   .   .
+   1    .  wN  wB  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: white
+  Turn: 1
+  Move: B2 -> B3
+
+   5   bK  bQ  bB  bN   .
+   4    .   .  bp  bp   .
+   3    .  wp   .   .   .
+   2    .   .  wp   .   .
+   1    .  wN  wB  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: black
+  Turn: 1
+  Move: D4 -> D3
+
+   5   bK  bQ  bB  bN   .
+   4    .   .  bp   .   .
+   3    .  wp   .  bp   .
+   2    .   .  wp   .   .
+   1    .  wN  wB  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: white
+  Turn: 2
+  Move: C1 -> A3
+
+   5   bK  bQ  bB  bN   .
+   4    .   .  bp   .   .
+   3   wB  wp   .  bp   .
+   2    .   .  wp   .   .
+   1    .  wN   .  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: black
+  Turn: 2
+  Move: B5 -> B4
+
+   5   bK   .  bB  bN   .
+   4    .  bQ  bp   .   .
+   3   wB  wp   .  bp   .
+   2    .   .  wp   .   .
+   1    .  wN   .  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: white
+  Turn: 3
+  Move: A3 -> B4 (Captured bQ)
+
+   5   bK   .  bB  bN   .
+   4    .  wB  bp   .   .
+   3    .  wp   .  bp   .
+   2    .   .  wp   .   .
+   1    .  wN   .  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: black
+  Turn: 3
+  Move: A5 -> B4 (Captured wB)
+
+   5    .   .  bB  bN   .
+   4    .  bK  bp   .   .
+   3    .  wp   .  bp   .
+   2    .   .  wp   .   .
+   1    .  wN   .  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: white
+  Turn: 4
+  Move: C2 -> C3
+
+   5    .   .  bB  bN   .
+   4    .  bK  bp   .   .
+   3    .  wp  wp  bp   .
+   2    .   .   .   .   .
+   1    .  wN   .  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: black
+  Turn: 4
+  Move: D5 -> E3
+
+   5    .   .  bB   .   .
+   4    .  bK  bp   .   .
+   3    .  wp  wp  bp  bN
+   2    .   .   .   .   .
+   1    .  wN   .  wQ  wK
+
+        A   B   C   D   E
+==================================================
+
+Current Board State
+
+  Player Name: white
+  Turn: 5
+  Move: C3 -> B4 (Captured bK)
+
+   5    .   .  bB   .   .
+   4    .  wp  bp   .   .
+   3    .  wp   .  bp  bN
+   2    .   .   .   .   .
+   1    .  wN   .  wQ  wK
+
+        A   B   C   D   E
+==================================================
+GAME OVER!
+white won in 5 turns!
+==================================================
